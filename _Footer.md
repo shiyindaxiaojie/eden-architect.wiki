@@ -1,1 +1,1 @@
-![](https://cdn.jsdelivr.net/gh/shiyindaxiaojie/shiyindaxiaojie.github.io/img/banner.png)
+感谢您花了宝贵的时间阅读文档，由于笔者只能利用一些摸鱼时间进行整理，内容难免会存在一些疏漏，欢迎提 ISSUE 或者通过邮箱 <a href="mailto:shiyindaxiaojie@gmail.com" rel="nofollow">shiyindaxiaojie@gmail.com</a> 讨论。

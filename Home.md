@@ -1,11 +1,11 @@
 
 Welcome to the eden-architect wiki!
 
-## 介绍
+# 介绍
 
 Eden* Architect 致力于提供企业开发的一站式解决方案。此项目包含开发分布式应用服务的必需组件，您只需要添加一些注解和少量配置，就可以将 `Spring Boot` 应用接入微服务解决方案，通过中间件来迅速搭建分布式应用系统。
 
-## 目录
+# 目录
 - [首页](https://github.com/shiyindaxiaojie/eden-architect/wiki)
 - [如何贡献](https://github.com/shiyindaxiaojie/eden-architect/wiki/how-to-contribute)
 - [版本说明](https://github.com/shiyindaxiaojie/eden-architect/wiki/release-notes)
