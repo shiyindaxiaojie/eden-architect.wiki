@@ -1,1 +1,1 @@
-感谢您花了宝贵的时间阅读文档，由于笔者只能利用一些摸鱼时间进行整理，内容难免会存在一些疏漏，欢迎提 ISSUE 或者通过邮箱 <a href="mailto:shiyindaxiaojie@gmail.com" rel="nofollow">shiyindaxiaojie@gmail.com</a> 讨论。
+感谢您花费宝贵的时间阅读本文档，由于笔者只能利用工作之余进行整理，内容难免会存在一些疏漏，敬请谅解，欢迎提 ISSUE 或者通过邮箱 <a href="mailto:shiyindaxiaojie@gmail.com" rel="nofollow">shiyindaxiaojie@gmail.com</a> 讨论。
