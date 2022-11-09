@@ -26,7 +26,7 @@
 
 ## merge 最新代码
 
-fork 出来的代码后，原仓库 Master 分支可能出现了新的提交，这时候为了避免提交的  PR 和 Master 中的提交出现冲突，需要及时 merge master 分支(master 分支对应当前仓库的 2.2.x 和 2021.x 两个主干分支，同时维护)。
+fork 出来的代码后，原仓库 Master 分支可能出现了新的提交，这时候为了避免提交的  PR 和 Master 中的提交出现冲突，需要及时 merge master 分支。
 
 - 在你本机的 `eden-architect` 目录下，执行 `git remote add upstream https://github.com/shiyindaxiaojie/eden-architect` 将原始仓库地址添加到 remote stream 中。
 - 在你本机的 `eden-architect` 目录下，执行 `git fetch upstream` 将 remote stream fetch 到本地。
@@ -48,4 +48,4 @@ fork 出来的代码后，原仓库 Master 分支可能出现了新的提交，�
 
 ## 提交PR
 
-  提交 PR，根据 `Pull request template` 写明修改点和实现的功能，等待 code review 和 合并，成为 Spring Cloud Alibaba contributor，为更好用的 Spring Cloud 做出贡献。
+提交 PR，根据 `Pull request template` 写明修改点和实现的功能，等待 code review 和 合并，成为项目 Contributor，为 IT 技术圈子做出贡献。
